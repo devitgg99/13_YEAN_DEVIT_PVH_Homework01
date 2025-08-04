@@ -90,6 +90,7 @@ fun main() {
                     }else{
                         if(buyMore.equals("y", ignoreCase = true)) {
                             isMenuOpen = true
+                            askBuyMore = false
                         }else{
                             isMenuOpen = false
                             val t = Table(3, BorderStyle.UNICODE_ROUND_BOX_WIDE, ShownBorders.ALL)
